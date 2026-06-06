@@ -6,7 +6,7 @@
 
 ## Sobre este repositório
 
-Este repositório foi construído para ser um guia de aprendizado **autocontido e rigoroso** sobre Machine Learning. O conteúdo foi organizado para que alguém sem experiência prévia na área consiga acompanhar desde os fundamentos matemáticos até técnicas avançadas de modelagem, interpretabilidade e produção de modelos.
+Este repositório é um guia de aprendizado **autocontido e rigoroso** sobre Machine Learning, com **55 notebooks** cobrindo do zero ao avançado. O conteúdo foi organizado para que alguém sem experiência prévia na área consiga acompanhar desde os fundamentos matemáticos até técnicas avançadas de modelagem, interpretabilidade e produção de modelos.
 
 Cada módulo é composto por **notebooks Jupyter (`.ipynb`)** com:
 - Explicações teóricas detalhadas
@@ -31,18 +31,15 @@ machine-learning-crash-course/
 │
 ├── 01_introducao_ao_ml/
 │   ├── 01_o_que_e_machine_learning.ipynb
-│   ├── 02_taxonomia_dos_algoritmos.ipynb
-│   ├── 03_pipeline_ml_completo.ipynb
-│   └── 04_ferramentas_e_ecossistema.ipynb
+│   ├── 02_pipeline_ml_completo.ipynb
+│   └── 03_ferramentas_e_ecossistema.ipynb
 │
 ├── 02_pre_processamento/
-│   ├── 01_tipos_de_dados.ipynb
+│   ├── 01_tipos_de_dados_e_normalizacao.ipynb
 │   ├── 02_dados_categoricos.ipynb
-│   ├── 03_normalizacao_e_padronizacao.ipynb
-│   ├── 04_dados_faltantes.ipynb
-│   ├── 05_dados_desbalanceados.ipynb
-│   ├── 06_feature_engineering.ipynb
-│   └── 07_selecao_de_features.ipynb
+│   ├── 03_dados_faltantes_e_desbalanceados.ipynb
+│   ├── 04_feature_engineering.ipynb
+│   └── 05_selecao_de_features.ipynb
 │
 ├── 03_aprendizado_supervisionado/
 │   ├── regressao/
@@ -69,7 +66,7 @@ machine-learning-crash-course/
 │   ├── 05_tsne_e_umap.ipynb
 │   └── 06_modelos_de_mistura_gaussiana.ipynb
 │
-├── 05_avaliacao_e_selecao_de_modelos/
+├── 05_avaliacao_e_selecao/
 │   ├── 01_metricas_regressao.ipynb
 │   ├── 02_metricas_classificacao.ipynb
 │   ├── 03_cross_validation.ipynb
@@ -125,10 +122,9 @@ Panorama geral da área, tipos de aprendizado, fluxo de um projeto real e as pri
 
 Tópico mais subestimado e mais importante na prática. Cobrimos:
 
+- **Tipos de dados e normalização**: Min-Max Scaling, Z-score, Robust Scaler — quando usar cada um
 - **Dados categóricos**: Label Encoding, One-Hot Encoding, Target Encoding, Embeddings
-- **Normalização**: Min-Max Scaling, Z-score, Robust Scaler — quando usar cada um
-- **Dados faltantes**: MCAR, MAR, MNAR — imputação simples, KNN, MICE
-- **Dados desbalanceados**: Oversampling (SMOTE, ADASYN), Undersampling, class_weight, threshold tuning
+- **Dados faltantes e desbalanceados**: MCAR, MAR, MNAR — imputação simples, KNN, MICE; Oversampling (SMOTE, ADASYN), Undersampling, class_weight, threshold tuning
 - **Feature Engineering**: criação de variáveis, interações, transformações (log, Box-Cox)
 - **Seleção de Features**: Filter, Wrapper, Embedded methods, SHAP-based selection
 
@@ -243,17 +239,19 @@ Ao longo dos notebooks, referenciamos os artigos que deram origem a cada técnic
 
 ## Progresso do conteúdo
 
-| Módulo | Status |
-|---|---|
-| 00 — Fundamentos Matemáticos | 🔄 Em desenvolvimento |
-| 01 — Introdução ao ML | 🔄 Em desenvolvimento |
-| 02 — Pré-processamento | 📋 Planejado |
-| 03 — Aprendizado Supervisionado | 📋 Planejado |
-| 04 — Aprendizado Não-Supervisionado | 📋 Planejado |
-| 05 — Avaliação e Seleção de Modelos | 📋 Planejado |
-| 06 — Redes Neurais | 📋 Planejado |
-| 07 — Tópicos Avançados | 📋 Planejado |
-| 08 — Projetos Aplicados | 📋 Planejado |
+Todos os **55 notebooks** do curso foram concluídos e estão disponíveis para estudo.
+
+| Módulo | Notebooks | Status |
+|---|---|---|
+| 00 — Fundamentos Matemáticos | 4 | ✅ Completo |
+| 01 — Introdução ao ML | 3 | ✅ Completo |
+| 02 — Pré-processamento | 5 | ✅ Completo |
+| 03 — Aprendizado Supervisionado | 13 | ✅ Completo |
+| 04 — Aprendizado Não-Supervisionado | 6 | ✅ Completo |
+| 05 — Avaliação e Seleção de Modelos | 6 | ✅ Completo |
+| 06 — Redes Neurais | 8 | ✅ Completo |
+| 07 — Tópicos Avançados | 5 | ✅ Completo |
+| 08 — Projetos Aplicados | 5 | ✅ Completo |
 
 ---
 
