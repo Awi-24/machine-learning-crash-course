@@ -6,7 +6,7 @@
 
 ## Sobre este repositório
 
-Este repositório é um guia de aprendizado **autocontido e rigoroso** sobre Machine Learning, com **55 notebooks** cobrindo do zero ao avançado. O conteúdo foi organizado para que alguém sem experiência prévia na área consiga acompanhar desde os fundamentos matemáticos até técnicas avançadas de modelagem, interpretabilidade e produção de modelos.
+Este repositório é um guia de aprendizado **autocontido e rigoroso** sobre Machine Learning, com **58 notebooks** cobrindo do zero ao avançado. O conteúdo foi organizado para que alguém sem experiência prévia na área consiga acompanhar desde os fundamentos matemáticos até técnicas avançadas de modelagem, interpretabilidade e produção de modelos.
 
 Cada módulo é composto por **notebooks Jupyter (`.ipynb`)** com:
 - Explicações teóricas detalhadas
@@ -91,12 +91,17 @@ machine-learning-crash-course/
 │   ├── 04_modelos_generativos.ipynb
 │   └── 05_interpretabilidade.ipynb
 │
-└── 08_projetos_aplicados/
-    ├── 01_churn_prediction.ipynb
-    ├── 02_deteccao_de_fraude.ipynb
-    ├── 03_previsao_de_series_temporais.ipynb
-    ├── 04_nlp_analise_sentimentos.ipynb
-    └── 05_visao_computacional.ipynb
+├── 08_projetos_aplicados/
+│   ├── 01_churn_prediction.ipynb
+│   ├── 02_deteccao_de_fraude.ipynb
+│   ├── 03_previsao_de_series_temporais.ipynb
+│   ├── 04_nlp_analise_sentimentos.ipynb
+│   └── 05_visao_computacional.ipynb
+│
+└── 09_tensorflow_e_keras/
+    ├── 01_introducao_ao_tensorflow_e_keras.ipynb
+    ├── 02_apis_do_keras_e_treinamento.ipynb
+    └── 03_recursos_avancados_e_producao.ipynb
 ```
 
 ---
@@ -150,7 +155,7 @@ Como medir corretamente o desempenho de um modelo, evitar data leakage, entender
 
 ### 06 — Redes Neurais
 
-Da álgebra do perceptron ao backpropagation, das funções de ativação (ReLU, GELU, Swish, Sigmoid, Tanh, Softmax) aos otimizadores modernos (SGD, Adam, AdamW, RMSProp). Incluímos CNNs para visão e RNNs/LSTMs para séries temporais, tudo em PyTorch.
+Da álgebra do perceptron ao backpropagation, das funções de ativação (ReLU, GELU, Swish, Sigmoid, Tanh, Softmax) aos otimizadores modernos (SGD, Adam, AdamW, RMSProp). Incluímos CNNs para visão e RNNs/LSTMs para séries temporais em PyTorch. Para TensorFlow/Keras, veja o módulo `09_tensorflow_e_keras/`.
 
 ### 07 — Tópicos Avançados
 
@@ -159,6 +164,16 @@ Mecanismo de atenção, arquitetura Transformer, Transfer Learning, Aprendizado 
 ### 08 — Projetos Aplicados
 
 Projetos end-to-end conectando todos os tópicos anteriores em problemas reais de indústria.
+
+### 09 — TensorFlow e Keras
+
+Aprofundamento no ecossistema TensorFlow/Keras, complementando o PyTorch do módulo 06:
+
+| Notebook | Conteúdo principal |
+|---|---|
+| Introdução | História TF/Keras, tensores, `GradientTape`, `@tf.function`, comparação com PyTorch |
+| APIs e Treinamento | Sequential API, Functional API, `compile`/`fit`/`evaluate`, classificação prática |
+| Recursos Avançados | `tf.data`, callbacks, loop customizado, salvar modelos, TFLite, TensorBoard |
 
 ---
 
@@ -239,7 +254,7 @@ Ao longo dos notebooks, referenciamos os artigos que deram origem a cada técnic
 
 ## Progresso do conteúdo
 
-Todos os **55 notebooks** do curso foram concluídos e estão disponíveis para estudo.
+Todos os **58 notebooks** do curso foram concluídos e estão disponíveis para estudo.
 
 | Módulo | Notebooks | Status |
 |---|---|---|
@@ -252,6 +267,7 @@ Todos os **55 notebooks** do curso foram concluídos e estão disponíveis para 
 | 06 — Redes Neurais | 8 | ✅ Completo |
 | 07 — Tópicos Avançados | 5 | ✅ Completo |
 | 08 — Projetos Aplicados | 5 | ✅ Completo |
+| 09 — TensorFlow e Keras | 3 | ✅ Completo |
 
 ---
 
